@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">DemoAiSms</string>
+
+    <!-- Assistant brand -->
+    <string name="assistant_name">小助 · 短信管家</string>
+    <string name="assistant_subtitle">%1$s · 私人短信助理</string>
+    <string name="assistant_greeting_morning">早上好，主人</string>
+    <string name="assistant_greeting_noon">中午好，主人</string>
+    <string name="assistant_greeting_afternoon">下午好，主人</string>
+    <string name="assistant_greeting_evening">晚上好，主人</string>
+
+    <!-- Overview / hero -->
+    <string name="sms_inbox_title">今日短信概览</string>
+    <string name="overview_subtitle">%1$s · 智能分流</string>
+    <string name="overview_today_label">今日短信</string>
+    <string name="overview_unit">条</string>
+    <string name="hero_brief_label">小助 · 今日简报</string>
+    <string name="hero_headline_empty">今天还没有收到短信</string>
+    <string name="hero_headline_format">已为你整理 %1$d 条短信</string>
+    <string name="hero_subline_empty">新短信到达后，小助会第一时间分类并提醒你</string>
+    <string name="hero_subline_attention_muted">其中 %1$d 条需留意，%2$d 条已自动静默</string>
+    <string name="hero_subline_attention">其中 %1$d 条需要你留意，已为你标好优先级</string>
+    <string name="hero_subline_muted">%1$d 条营销/骚扰短信已自动静默，保持清爽</string>
+    <string name="hero_subline_calm">都是普通通知，没有需要你处理的事项</string>
+    <string name="hero_ai_deepseek">DeepSeek</string>
+    <string name="hero_ai_local">本地规则</string>
+    <string name="hero_ai_fallback">本地兜底</string>
+    <string name="hero_ai_hybrid">DeepSeek + 本地</string>
+    <string name="hero_ai_pending">分析中</string>
+    <string name="overview_breakdown_title">今日分流</string>
+    <string name="overview_breakdown_total">共 %1$d 条</string>
+    <string name="overview_urgent">紧急处理</string>
+    <string name="overview_todo">待处理</string>
+    <string name="overview_notice">普通通知</string>
+    <string name="overview_suppressed">已静默</string>
+    <string name="overview_ai_local_only">未配置 DeepSeek API Key，当前使用本地规则分类</string>
+    <string name="overview_ai_ready">DeepSeek 智能分析已就绪</string>
+    <string name="overview_ai_pending_format">DeepSeek 正在分析 %1$d 条短信…</string>
+    <string name="overview_ai_counts">DeepSeek 分析 %1$d 条 · 本地兜底 %2$d 条</string>
+
+    <!-- Permissions -->
+    <string name="sms_permission_needed_title">开启短信守护</string>
+    <string name="sms_permission_needed_message">授权后，小助会在后台实时接收新短信，自动分类并在重要时提醒你。</string>
+    <string name="sms_permission_rationale">需要短信权限才能实时接收新短信，请允许该权限。</string>
+    <string name="sms_request_permission">允许接收短信</string>
+    <string name="sms_retry_permission">重新授权</string>
+    <string name="sms_open_settings">前往系统设置授权</string>
+    <string name="notification_permission_title">让小助及时提醒你</string>
+    <string name="notification_permission_message">允许通知后，验证码、账户风险等重要短信会实时弹出提醒；待办短信仅做静默提醒。</string>
+    <string name="notification_permission_rationale">需要通知权限才能实时提醒重要短信，请允许该权限。</string>
+    <string name="notification_permission_request">允许通知</string>
+    <string name="notification_permission_retry">重新授权通知</string>
+    <string name="notification_permission_open_settings">前往系统设置开启通知</string>
+    <string name="permission_feature_background">后台实时接收新短信</string>
+    <string name="permission_feature_ai">智能识别紧急与待办</string>
+    <string name="permission_feature_mute">营销骚扰自动静默</string>
+    <string name="notification_feature_realtime">紧急短信实时弹出提醒</string>
+    <string name="notification_feature_silent">待办短信静默提醒</string>
+    <string name="notification_feature_quiet">骚扰短信不打扰</string>
+    <string name="guard_active_title">短信守护运行中</string>
+    <string name="guard_active_subtitle">后台接收 · 重要提醒均已开启</string>
+    <string name="status_receive_enabled">✓ 后台接收已开启</string>
+    <string name="status_notification_enabled">✓ 重要提醒已开启</string>
+
+    <!-- ToDo -->
+    <string name="todo_section_title">待办清单</string>
+    <string name="todo_section_subtitle">小助已帮你提炼下一步行动</string>
+    <string name="todo_count">%1$d 项</string>
+    <string name="todo_empty_title">暂时没有待办</string>
+    <string name="todo_empty_message">需要你后续处理的短信，小助会自动整理到这里。</string>
+    <string name="todo_next_step">下一步：%1$s</string>
+    <string name="todo_mark_done">标记为已完成</string>
+    <string name="todo_completed_today">今日已完成 %1$d 项</string>
+    <string name="todo_done_badge">已完成</string>
+
+    <!-- Recent messages -->
+    <string name="recent_section_title">最近短信</string>
+    <string name="recent_section_subtitle">重要短信会高亮标记</string>
+    <string name="recent_count">共 %1$d 条</string>
+    <string name="recent_suppressed_note">已静默 %1$d 条营销/骚扰短信，仅统计数量，不展示内容</string>
+    <string name="sms_empty_title">还没有收到短信</string>
+    <string name="sms_empty_message">新短信到达后，小助会自动分类，重要短信会实时提醒。</string>
+    <string name="sms_unknown_time">时间未知</string>
+    <string name="sms_analyzing">正在分析短信内容…</string>
+    <string name="category_unknown">未分类</string>
+
+    <!-- Levels -->
+    <string name="level_urgent">紧急</string>
+    <string name="level_todo">待办</string>
+    <string name="level_notice">通知</string>
+    <string name="level_marketing">营销</string>
+    <string name="level_spam">骚扰</string>
+    <string name="level_unknown">分析中</string>
+
+    <!-- Classification source -->
+    <string name="source_deepseek">DeepSeek · %1$d%%</string>
+    <string name="source_deepseek_plain">DeepSeek</string>
+    <string name="source_local">本地兜底 · %1$d%%</string>
+    <string name="source_local_plain">本地兜底</string>
+    <string name="source_pending">待分析</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_group">短信智能提醒</string>
+    <string name="notif_channel_urgent_name">重要短信提醒</string>
+    <string name="notif_channel_urgent_desc">验证码、账户风险等需要立即关注的短信</string>
+    <string name="notif_channel_todo_name">待办短信提醒</string>
+    <string name="notif_channel_todo_desc">需要后续处理但不着急的短信（静默提醒）</string>
+    <string name="notif_urgent_title_with_category">重要短信 · %1$s</string>
+    <string name="notif_urgent_title">重要短信</string>
+    <string name="notif_todo_title_with_category">待办提醒 · %1$s</string>
+    <string name="notif_todo_title">待办提醒</string>
+    <string name="notif_otp_body">收到一条验证码短信，请打开应用查看</string>
+    <string name="notif_todo_body_with_action">%1$s\n下一步：%2$s</string>
+    <string name="notif_default_body">打开应用查看短信详情</string>
+</resources>

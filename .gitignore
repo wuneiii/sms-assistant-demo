@@ -1,0 +1,31 @@
+*.iml
+.gradle
+.kotlin
+.DS_Store
+
+# Build outputs (generated BuildConfig may embed build-time values such as DEEPSEEK_API_KEY)
+/build
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+
+# Local/sensitive configuration that may contain DeepSeek API keys or other secrets — never commit
+local.properties
+**/local.properties
+.env
+.env.*
+secrets.properties
+**/secrets.properties
+keystore.properties
+*.jks
+*.keystore
+*.key
+
+# IDE workspace state
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
